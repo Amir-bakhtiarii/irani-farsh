@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "IRANSans", Inter, system-ui, Avenir, Helvetica, Arial,
+    sans-serif;
+  font-weight: 100;
+  line-height: 1.5;
+}
+
+:root {
+  --primary-color: #cb1b1b;
+}
+
+body {
+ 
+  /* width: 1440px;
+  height: 4188px; */
+  margin: auto;
+}
+
+
+
+/*____________________]IRANSans__________________*/
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 100;
+  src: url("./assets/fonts/IRANSans.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 200;
+  src: url("./assets/fonts/IRANSans_UltraLight.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "IRANSans";
+  font-style: normal;
+  font-weight: 300;
+  src: url("./assets/fonts/IRANSans_Light.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 500;
+  src: url("./assets/fonts/IRANSans_Medium.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 700;
+  src: url("./assets/fonts/IRANSans_Bold.ttf") format("truetype");
+}
+
+
+/* مخفی کردن اسکرول بار فقط در بخش‌هایی که کلاس scrollbar-hide دارن */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE و Edge */
+  scrollbar-width: none;     /* Firefox */
+}
